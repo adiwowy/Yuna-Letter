@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Five Months of You</title>
+<meta name="claude:search" content="A pink love letter page. A “Hi Baby!” opening screen shows a flower holding an envelope; tapping it opens a five month anniversary letter.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#ffe8ef;--paper:#fffafb;--ink:#9c1f55;--rose:#b82a68;--petal:#ff9fbd;--dot:#ffc4d6;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+body{margin:0;min-height:100vh;color:var(--ink);background:var(--bg);font-family:"Cormorant Garamond",Georgia,serif;font-size:1.2rem;font-weight:500}
+.hint{font-style:italic;color:#75696f}
+h1,h2{font-family:"Great Vibes",cursive;font-weight:400;color:var(--rose);margin:0;text-align:center}
+#start{min-height:90vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px;text-align:center}
+h1{font-size:clamp(3.5rem,18vw,6rem)}
+button{font:inherit;color:var(--rose);background:none;border:0;cursor:pointer;border-radius:24px}
+button:focus-visible{outline:3px solid var(--rose)}
+#open svg{width:min(85vw,320px);display:block;transition:transform .3s}
+#open:hover svg,#open:focus-visible svg{transform:rotate(-5deg) scale(1.05)}
+#letter{display:none;max-width:600px;margin:24px auto;padding:32px 24px;background:var(--paper);border:2px solid var(--petal);outline:8px solid var(--paper);border-radius:12px;line-height:1.8;width:calc(100% - 80px);box-sizing:border-box}
+#letter.show{display:block;animation:in .7s ease-out}
+h2{font-size:2.6rem;line-height:1.2}
+.end{text-align:center;font-style:italic;color:var(--rose)}
+.song{display:inline-block;color:var(--rose);border:2px solid var(--petal);border-radius:24px;padding:8px 20px;text-decoration:none}
+#back{display:block;margin:24px auto 0;padding:10px 20px;border:2px solid var(--petal)}
+@keyframes in{from{opacity:0;transform:translateY(24px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="start">
+<h1>Hi Baby!</h1>
+<button id="open" aria-label="Open the letter">
+<svg viewBox="0 0 240 300" aria-hidden="true">
+<defs>
+<radialGradient id="a"><stop stop-color="#a8204f"/><stop offset="1" stop-color="#f27a9f"/></radialGradient>
+<radialGradient id="b"><stop stop-color="#e8769b"/><stop offset="1" stop-color="#ffd3df"/></radialGradient>
+<linearGradient id="w" x2="1"><stop stop-color="#f7c6d4"/><stop offset=".5" stop-color="#fff4f6"/><stop offset="1" stop-color="#eeb0c3"/></linearGradient>
+<path id="leaf" d="M0 0C14-22 38-24 54-6C36 12 14 14 0 0Z" fill="#5f8760" stroke="#426645"/>
+<g id="rose" stroke="#8c1f46" stroke-opacity=".35"><circle r="30"/><path d="M-29-5C-25 20-5 30 12 25C-6 20-20 8-19-14ZM28 8C30-14 14-30-7-28C10-22 22-10 18 14ZM-17 12C-10 24 14 24 21 4C8 16-6 17-17 12ZM-18-6C-14-22 8-24 17-10C2-17-9-14-18-6Z"/><path fill="none" stroke-opacity=".8" d="M-10 2C-12-12 9-15 11-2C12 9-4 12-5 2C-6-6 5-7 4 1"/></g>
+<g id="bud" fill="#fff"><circle r="4"/><circle cx="9" cy="5" r="3"/><circle cx="3" cy="11" r="3.5"/></g>
+</defs>
+<use href="#leaf" transform="translate(62 108) rotate(195)"/><use href="#leaf" transform="translate(178 108) rotate(-15)"/><use href="#leaf" transform="translate(105 60) rotate(-120)"/><use href="#leaf" transform="translate(150 65) rotate(-65)"/>
+<g fill="url(#b)"><use href="#rose" x="120" y="52"/><use href="#rose" x="60" y="103"/><use href="#rose" x="180" y="103"/></g>
+<g fill="url(#a)"><use href="#rose" x="82" y="70"/><use href="#rose" x="159" y="69"/><use href="#rose" x="120" y="108"/></g>
+<g fill="url(#b)"><use href="#rose" x="85" y="137"/><use href="#rose" x="157" y="137"/></g>
+<use href="#bud" x="38" y="72"/><use href="#bud" x="195" y="68"/><use href="#bud" x="116" y="76"/><use href="#bud" x="42" y="136"/><use href="#bud" x="192" y="134"/>
+<path d="M28 122Q70 175 120 150Q170 175 212 122L140 250L156 294L120 282L84 294L100 250Z" fill="url(#w)" stroke="#d98aa4"/>
+<path d="M28 122L122 250M212 122L118 250" stroke="#d98aa4" fill="none"/>
+<path d="M120 248C90 225 72 260 120 252C168 260 150 225 120 248ZM118 252L98 290M122 252L144 288" fill="#c4325f" stroke="#c4325f" stroke-width="5" stroke-linejoin="round"/>
+<g transform="rotate(-7 120 195)"><rect x="88" y="175" width="64" height="42" rx="3" fill="#fffdf8" stroke="#b98a6a"/><path d="M88 177L120 200L152 177" fill="none" stroke="#b98a6a"/><circle cx="120" cy="200" r="7" fill="#a8204f"/></g>
+</svg>
+</button>
+<p class="hint">click the flowers to proceed</p>
+</main>
+
+<article id="letter" tabindex="-1">
+<h2>Five Months of You</h2>
+<p class="end"><a class="song" href="https://www.youtube.com/watch?v=0CB-5jUXJF4" target="_blank" rel="noopener">♫ play this song while you read</a></p>
+<p>Five months. Somehow, such a small number holds so many memories, feelings and moments I wish I could keep forever.</p>
+<p>I don’t think I’ll ever get tired of telling you how much you mean to me. Even now, you still give me that feeling I can’t quite put into words. You make ordinary days feel special and even our simplest conversations are something I look forward to. A message from you can turn a long, tiring day into a good one.</p>
+<p>And this Christmas feels different, because it’s the first one I get to celebrate with a partner, with someone I value so much. I’ve had Christmases before, but never one with you in my life. Even with the distance between us, having you to greet, to think of and to share it with already makes it special. I hope it’s the first of many we’ll celebrate together.</p>
+<p>I know loving each other won’t always be easy. There will be days when things feel uncertain, when we’re both caught up in our own lives, or when the distance makes us wish we were closer. There will be nights when a call doesn’t feel like enough and all I’ll want is to be right beside you. But none of that makes me want you any less. If anything, it reminds me how much I’m looking forward to everything we have yet to share.</p>
+<p>I want to keep learning you: the little things that make you happy, the things that bother you, the thoughts you don’t always say out loud, even the parts of yourself you sometimes find hard to understand. I don’t want to love only the easy parts of you. I want to know you as you are, at your own pace, without you ever feeling you have to be anyone else.</p>
+<p>So I want to make you a promise. I’ll work even harder and put in even more effort for us. Being far apart means I can’t always show up the way I wish I could, but I’ll keep showing up in every way I can: in my time, my messages, my calls, my patience and in listening to you, especially on the hard days.</p>
+<p>And when we meet this January, I promise I’ll do my best to make it the best day ever. I want it to be a day we can keep going back to whenever the distance feels heavy. I can’t wait to see you and enjoy every moment we get together.</p>
+<p>Thank you for these five months. Thank you for letting me be part of your days, for your stories, your silliness, your little updates and all the ways you’ve made me feel loved. I hope I’ve given you even a fraction of the happiness you’ve given me.</p>
+<p>If there’s one thing I want you to remember, it’s that I’m still here, still falling for you and still excited about what comes next. I don’t know what every chapter will look like, but I know I want to write them with you.</p>
+<p>Happy fifth month of knowing each other, my love. Here’s to more memories, more laughter, more late-night conversations, our day in January and more reasons to fall in love with you.</p>
+<p class="end">You are still my favorite part of every day.</p>
+<button id="back">back to the flower</button>
+</article>
+<script>
+const s=document.getElementById('start'),l=document.getElementById('letter');
+function view(open){s.style.display=open?'none':'';l.classList.toggle('show',open);scrollTo(0,0);(open?l:document.getElementById('open')).focus({preventScroll:true})}
+document.getElementById('open').onclick=()=>view(true);
+document.getElementById('back').onclick=()=>view(false);
+</script>
+</body>
+</html>
